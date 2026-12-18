@@ -3,3 +3,6 @@ def division(a, b):
     if b == 0:
         raise ValueError("Cannot divide by zero.")
     return a / b
+
+def division_print(a, b):
+    print("Division function called")
